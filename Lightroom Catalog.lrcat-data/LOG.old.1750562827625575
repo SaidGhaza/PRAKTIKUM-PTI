@@ -1,0 +1,328 @@
+2025/06/22-11:09:33.950939 4cdc RocksDB version: 7.4.5
+2025/06/22-11:09:33.951104 4cdc Git sha 63973e8b0b0dc0ba8d799eecb2ab95357fbad0ad
+2025/06/22-11:09:33.951146 4cdc Compile date 2022-10-14 09:07:51
+2025/06/22-11:09:33.951182 4cdc DB SUMMARY
+2025/06/22-11:09:33.951208 4cdc DB Session ID:  UHB9PHVRYLDOUSLIBRPJ
+2025/06/22-11:09:33.955425 4cdc CURRENT file:  CURRENT
+2025/06/22-11:09:33.955492 4cdc IDENTITY file:  IDENTITY
+2025/06/22-11:09:33.955712 4cdc MANIFEST file:  MANIFEST-000206 size: 760 Bytes
+2025/06/22-11:09:33.955758 4cdc SST files in C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data dir, Total Num: 1, files: 000209.sst 
+2025/06/22-11:09:33.955794 4cdc Write Ahead Log file in C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data: 000205.log size: 0 ; 
+2025/06/22-11:09:33.956169 4cdc                         Options.error_if_exists: 0
+2025/06/22-11:09:33.956194 4cdc                       Options.create_if_missing: 1
+2025/06/22-11:09:33.956208 4cdc                         Options.paranoid_checks: 1
+2025/06/22-11:09:33.956220 4cdc             Options.flush_verify_memtable_count: 1
+2025/06/22-11:09:33.956231 4cdc                               Options.track_and_verify_wals_in_manifest: 0
+2025/06/22-11:09:33.956243 4cdc        Options.verify_sst_unique_id_in_manifest: 0
+2025/06/22-11:09:33.956255 4cdc                                     Options.env: 000000003A965650
+2025/06/22-11:09:33.956267 4cdc                                      Options.fs: WinFS
+2025/06/22-11:09:33.956279 4cdc                                Options.info_log: 000000003A8B4010
+2025/06/22-11:09:33.956290 4cdc                Options.max_file_opening_threads: 16
+2025/06/22-11:09:33.956301 4cdc                              Options.statistics: 0000000000000000
+2025/06/22-11:09:33.956311 4cdc                               Options.use_fsync: 0
+2025/06/22-11:09:33.956322 4cdc                       Options.max_log_file_size: 0
+2025/06/22-11:09:33.956333 4cdc                  Options.max_manifest_file_size: 536870912
+2025/06/22-11:09:33.956344 4cdc                   Options.log_file_time_to_roll: 0
+2025/06/22-11:09:33.956355 4cdc                       Options.keep_log_file_num: 1000
+2025/06/22-11:09:33.956366 4cdc                    Options.recycle_log_file_num: 0
+2025/06/22-11:09:33.956378 4cdc                         Options.allow_fallocate: 1
+2025/06/22-11:09:33.956389 4cdc                        Options.allow_mmap_reads: 0
+2025/06/22-11:09:33.956400 4cdc                       Options.allow_mmap_writes: 0
+2025/06/22-11:09:33.956410 4cdc                        Options.use_direct_reads: 0
+2025/06/22-11:09:33.956421 4cdc                        Options.use_direct_io_for_flush_and_compaction: 0
+2025/06/22-11:09:33.956432 4cdc          Options.create_missing_column_families: 0
+2025/06/22-11:09:33.956441 4cdc                              Options.db_log_dir: 
+2025/06/22-11:09:33.956462 4cdc                                 Options.wal_dir: 
+2025/06/22-11:09:33.956469 4cdc                Options.table_cache_numshardbits: 6
+2025/06/22-11:09:33.956477 4cdc                         Options.WAL_ttl_seconds: 0
+2025/06/22-11:09:33.956484 4cdc                       Options.WAL_size_limit_MB: 0
+2025/06/22-11:09:33.956491 4cdc                        Options.max_write_batch_group_size_bytes: 1048576
+2025/06/22-11:09:33.956499 4cdc             Options.manifest_preallocation_size: 4194304
+2025/06/22-11:09:33.956506 4cdc                     Options.is_fd_close_on_exec: 1
+2025/06/22-11:09:33.956513 4cdc                   Options.advise_random_on_open: 1
+2025/06/22-11:09:33.956519 4cdc                   Options.experimental_mempurge_threshold: 0.000000
+2025/06/22-11:09:33.956528 4cdc                    Options.db_write_buffer_size: 0
+2025/06/22-11:09:33.956535 4cdc                    Options.write_buffer_manager: 000000003A963940
+2025/06/22-11:09:33.956543 4cdc         Options.access_hint_on_compaction_start: 1
+2025/06/22-11:09:33.956550 4cdc           Options.random_access_max_buffer_size: 1048576
+2025/06/22-11:09:33.956558 4cdc                      Options.use_adaptive_mutex: 0
+2025/06/22-11:09:33.956619 4cdc                            Options.rate_limiter: 0000000000000000
+2025/06/22-11:09:33.956633 4cdc     Options.sst_file_manager.rate_bytes_per_sec: 0
+2025/06/22-11:09:33.956640 4cdc                       Options.wal_recovery_mode: 2
+2025/06/22-11:09:33.956647 4cdc                  Options.enable_thread_tracking: 0
+2025/06/22-11:09:33.956654 4cdc                  Options.enable_pipelined_write: 1
+2025/06/22-11:09:33.956661 4cdc                  Options.unordered_write: 0
+2025/06/22-11:09:33.956668 4cdc         Options.allow_concurrent_memtable_write: 1
+2025/06/22-11:09:33.956675 4cdc      Options.enable_write_thread_adaptive_yield: 1
+2025/06/22-11:09:33.956682 4cdc             Options.write_thread_max_yield_usec: 100
+2025/06/22-11:09:33.956689 4cdc            Options.write_thread_slow_yield_usec: 3
+2025/06/22-11:09:33.956696 4cdc                               Options.row_cache: None
+2025/06/22-11:09:33.956703 4cdc                              Options.wal_filter: None
+2025/06/22-11:09:33.956710 4cdc             Options.avoid_flush_during_recovery: 0
+2025/06/22-11:09:33.956718 4cdc             Options.allow_ingest_behind: 0
+2025/06/22-11:09:33.956724 4cdc             Options.two_write_queues: 0
+2025/06/22-11:09:33.956731 4cdc             Options.manual_wal_flush: 0
+2025/06/22-11:09:33.956738 4cdc             Options.wal_compression: 0
+2025/06/22-11:09:33.956745 4cdc             Options.atomic_flush: 0
+2025/06/22-11:09:33.956751 4cdc             Options.avoid_unnecessary_blocking_io: 0
+2025/06/22-11:09:33.956758 4cdc                 Options.persist_stats_to_disk: 0
+2025/06/22-11:09:33.956765 4cdc                 Options.write_dbid_to_manifest: 0
+2025/06/22-11:09:33.956772 4cdc                 Options.log_readahead_size: 0
+2025/06/22-11:09:33.956779 4cdc                 Options.file_checksum_gen_factory: Unknown
+2025/06/22-11:09:33.956786 4cdc                 Options.best_efforts_recovery: 0
+2025/06/22-11:09:33.956793 4cdc                Options.max_bgerror_resume_count: 2147483647
+2025/06/22-11:09:33.956800 4cdc            Options.bgerror_resume_retry_interval: 1000000
+2025/06/22-11:09:33.956808 4cdc             Options.allow_data_in_errors: 0
+2025/06/22-11:09:33.956814 4cdc             Options.db_host_id: __hostname__
+2025/06/22-11:09:33.956821 4cdc             Options.enforce_single_del_contracts: true
+2025/06/22-11:09:33.956829 4cdc             Options.max_background_jobs: 16
+2025/06/22-11:09:33.956836 4cdc             Options.max_background_compactions: -1
+2025/06/22-11:09:33.956843 4cdc             Options.max_subcompactions: 1
+2025/06/22-11:09:33.956851 4cdc             Options.avoid_flush_during_shutdown: 0
+2025/06/22-11:09:33.956858 4cdc           Options.writable_file_max_buffer_size: 1048576
+2025/06/22-11:09:33.956866 4cdc             Options.delayed_write_rate : 16777216
+2025/06/22-11:09:33.956873 4cdc             Options.max_total_wal_size: 0
+2025/06/22-11:09:33.956880 4cdc             Options.delete_obsolete_files_period_micros: 21600000000
+2025/06/22-11:09:33.956888 4cdc                   Options.stats_dump_period_sec: 600
+2025/06/22-11:09:33.956895 4cdc                 Options.stats_persist_period_sec: 600
+2025/06/22-11:09:33.956902 4cdc                 Options.stats_history_buffer_size: 1048576
+2025/06/22-11:09:33.956910 4cdc                          Options.max_open_files: -1
+2025/06/22-11:09:33.956918 4cdc                          Options.bytes_per_sync: 1048576
+2025/06/22-11:09:33.956925 4cdc                      Options.wal_bytes_per_sync: 524288
+2025/06/22-11:09:33.956933 4cdc                   Options.strict_bytes_per_sync: 0
+2025/06/22-11:09:33.956940 4cdc       Options.compaction_readahead_size: 0
+2025/06/22-11:09:33.956947 4cdc                  Options.max_background_flushes: -1
+2025/06/22-11:09:33.956955 4cdc Compression algorithms supported:
+2025/06/22-11:09:33.956971 4cdc 	kZSTD supported: 0
+2025/06/22-11:09:33.956979 4cdc 	kSnappyCompression supported: 0
+2025/06/22-11:09:33.956986 4cdc 	kBZip2Compression supported: 0
+2025/06/22-11:09:33.956994 4cdc 	kZlibCompression supported: 0
+2025/06/22-11:09:33.957039 4cdc 	kLZ4Compression supported: 0
+2025/06/22-11:09:33.957050 4cdc 	kXpressCompression supported: 0
+2025/06/22-11:09:33.957058 4cdc 	kLZ4HCCompression supported: 0
+2025/06/22-11:09:33.957066 4cdc 	kZSTDNotFinalCompression supported: 0
+2025/06/22-11:09:33.957079 4cdc Fast CRC32 supported: Not supported on x86
+2025/06/22-11:09:33.957087 4cdc DMutex implementation: std::mutex
+2025/06/22-11:09:33.959157 4cdc [db\version_set.cc:4948] Recovering from manifest file: C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data/MANIFEST-000206
+2025/06/22-11:09:33.959497 4cdc [db\column_family.cc:614] --------------- Options for column family [default]:
+2025/06/22-11:09:33.959512 4cdc               Options.comparator: leveldb.BytewiseComparator
+2025/06/22-11:09:33.959520 4cdc           Options.merge_operator: None
+2025/06/22-11:09:33.959525 4cdc        Options.compaction_filter: None
+2025/06/22-11:09:33.959531 4cdc        Options.compaction_filter_factory: None
+2025/06/22-11:09:33.959536 4cdc  Options.sst_partitioner_factory: None
+2025/06/22-11:09:33.959541 4cdc         Options.memtable_factory: SkipListFactory
+2025/06/22-11:09:33.959546 4cdc            Options.table_factory: BlockBasedTable
+2025/06/22-11:09:33.959591 4cdc            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (000000003A8F3D30)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 1
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  checksum: 1
+  no_block_cache: 0
+  block_cache: 000000003A754690
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 268435456
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.500
+  block_cache_compressed: 0000000000000000
+  persistent_cache: 0000000000000000
+  block_size: 65536
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: bloomfilter
+  whole_key_filtering: 1
+  verify_compression: 0
+  read_amp_bytes_per_bit: 0
+  format_version: 5
+  enable_index_compression: 1
+  block_align: 0
+  max_auto_readahead_size: 262144
+  prepopulate_block_cache: 0
+  initial_auto_readahead_size: 8192
+2025/06/22-11:09:33.959598 4cdc        Options.write_buffer_size: 134217728
+2025/06/22-11:09:33.959604 4cdc  Options.max_write_buffer_number: 3
+2025/06/22-11:09:33.959609 4cdc        Options.compression[0]: NoCompression
+2025/06/22-11:09:33.959614 4cdc        Options.compression[1]: NoCompression
+2025/06/22-11:09:33.959619 4cdc        Options.compression[2]: NoCompression
+2025/06/22-11:09:33.959624 4cdc        Options.compression[3]: NoCompression
+2025/06/22-11:09:33.959629 4cdc        Options.compression[4]: NoCompression
+2025/06/22-11:09:33.959634 4cdc        Options.compression[5]: NoCompression
+2025/06/22-11:09:33.959640 4cdc        Options.compression[6]: NoCompression
+2025/06/22-11:09:33.959645 4cdc                  Options.bottommost_compression: Disabled
+2025/06/22-11:09:33.959650 4cdc       Options.prefix_extractor: nullptr
+2025/06/22-11:09:33.959655 4cdc   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2025/06/22-11:09:33.959661 4cdc             Options.num_levels: 7
+2025/06/22-11:09:33.959666 4cdc        Options.min_write_buffer_number_to_merge: 2
+2025/06/22-11:09:33.959671 4cdc     Options.max_write_buffer_number_to_maintain: 0
+2025/06/22-11:09:33.959676 4cdc     Options.max_write_buffer_size_to_maintain: 0
+2025/06/22-11:09:33.959681 4cdc            Options.bottommost_compression_opts.window_bits: -14
+2025/06/22-11:09:33.959686 4cdc                  Options.bottommost_compression_opts.level: 32767
+2025/06/22-11:09:33.959692 4cdc               Options.bottommost_compression_opts.strategy: 0
+2025/06/22-11:09:33.959697 4cdc         Options.bottommost_compression_opts.max_dict_bytes: 0
+2025/06/22-11:09:33.959707 4cdc         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2025/06/22-11:09:33.959729 4cdc         Options.bottommost_compression_opts.parallel_threads: 1
+2025/06/22-11:09:33.959735 4cdc                  Options.bottommost_compression_opts.enabled: false
+2025/06/22-11:09:33.959741 4cdc         Options.bottommost_compression_opts.max_dict_buffer_bytes: 0
+2025/06/22-11:09:33.959747 4cdc         Options.bottommost_compression_opts.use_zstd_dict_trainer: true
+2025/06/22-11:09:33.959752 4cdc            Options.compression_opts.window_bits: -14
+2025/06/22-11:09:33.959757 4cdc                  Options.compression_opts.level: 32767
+2025/06/22-11:09:33.959762 4cdc               Options.compression_opts.strategy: 0
+2025/06/22-11:09:33.959768 4cdc         Options.compression_opts.max_dict_bytes: 0
+2025/06/22-11:09:33.959773 4cdc         Options.compression_opts.zstd_max_train_bytes: 0
+2025/06/22-11:09:33.959778 4cdc         Options.compression_opts.use_zstd_dict_trainer: true
+2025/06/22-11:09:33.959783 4cdc         Options.compression_opts.parallel_threads: 1
+2025/06/22-11:09:33.959789 4cdc                  Options.compression_opts.enabled: false
+2025/06/22-11:09:33.959794 4cdc         Options.compression_opts.max_dict_buffer_bytes: 0
+2025/06/22-11:09:33.959799 4cdc      Options.level0_file_num_compaction_trigger: 2
+2025/06/22-11:09:33.959804 4cdc          Options.level0_slowdown_writes_trigger: 20
+2025/06/22-11:09:33.959809 4cdc              Options.level0_stop_writes_trigger: 36
+2025/06/22-11:09:33.959815 4cdc                   Options.target_file_size_base: 33554432
+2025/06/22-11:09:33.959820 4cdc             Options.target_file_size_multiplier: 1
+2025/06/22-11:09:33.959825 4cdc                Options.max_bytes_for_level_base: 335544320
+2025/06/22-11:09:33.959830 4cdc Options.level_compaction_dynamic_level_bytes: 0
+2025/06/22-11:09:33.959835 4cdc          Options.max_bytes_for_level_multiplier: 10.000000
+2025/06/22-11:09:33.959842 4cdc Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2025/06/22-11:09:33.959847 4cdc Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2025/06/22-11:09:33.959852 4cdc Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2025/06/22-11:09:33.959857 4cdc Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2025/06/22-11:09:33.959863 4cdc Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2025/06/22-11:09:33.959868 4cdc Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2025/06/22-11:09:33.959873 4cdc Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2025/06/22-11:09:33.959878 4cdc       Options.max_sequential_skip_in_iterations: 8
+2025/06/22-11:09:33.959884 4cdc                    Options.max_compaction_bytes: 838860800
+2025/06/22-11:09:33.959889 4cdc                        Options.arena_block_size: 1048576
+2025/06/22-11:09:33.959894 4cdc   Options.soft_pending_compaction_bytes_limit: 68719476736
+2025/06/22-11:09:33.959899 4cdc   Options.hard_pending_compaction_bytes_limit: 274877906944
+2025/06/22-11:09:33.959905 4cdc                Options.disable_auto_compactions: 0
+2025/06/22-11:09:33.959911 4cdc                        Options.compaction_style: kCompactionStyleLevel
+2025/06/22-11:09:33.959917 4cdc                          Options.compaction_pri: kMinOverlappingRatio
+2025/06/22-11:09:33.959922 4cdc Options.compaction_options_universal.size_ratio: 1
+2025/06/22-11:09:33.959928 4cdc Options.compaction_options_universal.min_merge_width: 2
+2025/06/22-11:09:33.959933 4cdc Options.compaction_options_universal.max_merge_width: 4294967295
+2025/06/22-11:09:33.959938 4cdc Options.compaction_options_universal.max_size_amplification_percent: 200
+2025/06/22-11:09:33.959946 4cdc Options.compaction_options_universal.compression_size_percent: -1
+2025/06/22-11:09:33.959953 4cdc Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2025/06/22-11:09:33.959958 4cdc Options.compaction_options_fifo.max_table_files_size: 1073741824
+2025/06/22-11:09:33.959963 4cdc Options.compaction_options_fifo.allow_compaction: 0
+2025/06/22-11:09:33.960029 4cdc                   Options.table_properties_collectors: 
+2025/06/22-11:09:33.960044 4cdc                   Options.inplace_update_support: 0
+2025/06/22-11:09:33.960051 4cdc                 Options.inplace_update_num_locks: 10000
+2025/06/22-11:09:33.960057 4cdc               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2025/06/22-11:09:33.960063 4cdc               Options.memtable_whole_key_filtering: 0
+2025/06/22-11:09:33.960068 4cdc   Options.memtable_huge_page_size: 0
+2025/06/22-11:09:33.960073 4cdc                           Options.bloom_locality: 0
+2025/06/22-11:09:33.960078 4cdc                    Options.max_successive_merges: 0
+2025/06/22-11:09:33.960084 4cdc                Options.optimize_filters_for_hits: 0
+2025/06/22-11:09:33.960089 4cdc                Options.paranoid_file_checks: 0
+2025/06/22-11:09:33.960094 4cdc                Options.force_consistency_checks: 1
+2025/06/22-11:09:33.960099 4cdc                Options.report_bg_io_stats: 0
+2025/06/22-11:09:33.960104 4cdc                               Options.ttl: 2592000
+2025/06/22-11:09:33.960109 4cdc          Options.periodic_compaction_seconds: 0
+2025/06/22-11:09:33.960114 4cdc                       Options.enable_blob_files: true
+2025/06/22-11:09:33.960119 4cdc                           Options.min_blob_size: 65536
+2025/06/22-11:09:33.960125 4cdc                          Options.blob_file_size: 134217728
+2025/06/22-11:09:33.960130 4cdc                   Options.blob_compression_type: NoCompression
+2025/06/22-11:09:33.960135 4cdc          Options.enable_blob_garbage_collection: true
+2025/06/22-11:09:33.960140 4cdc      Options.blob_garbage_collection_age_cutoff: 0.250000
+2025/06/22-11:09:33.960147 4cdc Options.blob_garbage_collection_force_threshold: 1.000000
+2025/06/22-11:09:33.960152 4cdc          Options.blob_compaction_readahead_size: 0
+2025/06/22-11:09:33.960157 4cdc                Options.blob_file_starting_level: 0
+2025/06/22-11:09:33.964309 4cdc [db\version_set.cc:4996] Recovered from manifest file:C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data/MANIFEST-000206 succeeded,manifest_file_number is 206, next_file_number is 212, last_sequence is 208, log_number is 201,prev_log_number is 0,max_column_family is 0,min_log_number_to_keep is 201
+2025/06/22-11:09:33.964330 4cdc [db\version_set.cc:5005] Column family [default] (ID 0), log number is 201
+2025/06/22-11:09:33.964783 4cdc [db\db_impl\db_impl_open.cc:532] DB ID: 761cb405-93ad-11ef-a5e1-e38b8a42934f
+2025/06/22-11:09:33.971786 4cdc EVENT_LOG_v1 {"time_micros": 1750561773971775, "job": 1, "event": "recovery_started", "wal_files": [205]}
+2025/06/22-11:09:33.971811 4cdc [db\db_impl\db_impl_open.cc:938] Recovering log #205 mode 2
+2025/06/22-11:09:33.973904 4cdc EVENT_LOG_v1 {"time_micros": 1750561773973895, "job": 1, "event": "recovery_finished"}
+2025/06/22-11:09:33.974668 4cdc [db\version_set.cc:4467] Creating manifest 214
+2025/06/22-11:09:33.995868 4cdc [db\db_impl\db_impl_files.cc:360] [JOB 2] Tried to delete a non-existing file C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data/000065.blob type=10 #65 -- IO error: No such file or directory: Failed to delete: C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data/000065.blob: The system cannot find the file specified.
+
+2025/06/22-11:09:33.995912 4cdc EVENT_LOG_v1 {"time_micros": 1750561773995899, "job": 2, "event": "blob_file_deletion", "file_number": 65, "status": "IO error: No such file or directory: Failed to delete: C:\Users\advan\OneDrive\Pictures\Lightroom\Lightroom Catalog.lrcat-data/000065.blob: The system cannot find the file specified.
+"}
+2025/06/22-11:09:33.996401 4cdc [db\db_impl\db_impl_open.cc:1966] SstFileManager instance 000000001864D9A0
+2025/06/22-11:09:33.996570 4b24 (Original Log Time 2025/06/22-11:09:33.996555) [db\db_impl\db_impl_compaction_flush.cc:3244] Compaction nothing to do
+2025/06/22-11:09:33.999210 4cdc DB pointer 000000001912EFC0
+2025/06/22-11:09:33.999925 2af8 [db\db_impl\db_impl.cc:1043] ------- DUMPING STATS -------
+2025/06/22-11:09:33.999957 2af8 [db\db_impl\db_impl.cc:1044] 
+** DB Stats **
+Uptime(secs): 0.0 total, 0.0 interval
+Cumulative writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 GB, 0.00 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:00:0.000 H:M:S, 0.0 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L1      1/0    2.68 MB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Sum      1/0    2.68 MB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 5, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 1.0
+
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+Block cache LRUCache@000000003A754690#19968 capacity: 256.00 MB collections: 1 last_copies: 0 last_secs: 0.000101 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
+2025/06/22-11:19:34.016358 2af8 [db\db_impl\db_impl.cc:1043] ------- DUMPING STATS -------
+2025/06/22-11:19:34.016516 2af8 [db\db_impl\db_impl.cc:1044] 
+** DB Stats **
+Uptime(secs): 600.1 total, 600.0 interval
+Cumulative writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 GB, 0.00 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:00:0.000 H:M:S, 0.0 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L1      1/0    2.68 MB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Sum      1/0    2.68 MB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0       0.0       0.0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop Rblob(GB) Wblob(GB)
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Blob file count: 5, total size: 0.0 GB, garbage size: 0.0 GB, space amp: 1.0
+
+Uptime(secs): 600.1 total, 600.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+Block cache LRUCache@000000003A754690#19968 capacity: 256.00 MB collections: 2 last_copies: 0 last_secs: 0.000194 secs_since: 0
+Block cache entry stats(count,size,portion): Misc(1,0.00 KB,0%)
+
+** File Read Latency Histogram By Level [default] **
